@@ -16,7 +16,7 @@ import requests
 
 BASE_URL = os.environ.get(
     "LIVE_URL",
-    "https://monitorlegistativo-production.up.railway.app"
+    "https://legislativo.ecosistematransparencia.com.ar"
 ).rstrip("/")
 
 TIMEOUT = 20  # segundos

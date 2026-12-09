@@ -26,7 +26,7 @@ import statistics
 from datetime import datetime, timezone
 
 ANTHROPIC_API_KEY = os.getenv("ANTHROPIC_API_KEY", "")
-MODEL = os.getenv("ANTHROPIC_MODEL", "claude-sonnet-4-5")
+MODEL = os.getenv("ANTHROPIC_MODEL", "claude-sonnet-5-5")
 
 try:
     import anthropic

@@ -41,7 +41,7 @@ from bs4 import BeautifulSoup
 HEADERS = {
     "User-Agent": (
         "Mozilla/5.0 (compatible; MonitorLegislativo/1.1; "
-        "+https://monitorlegistativo-production.up.railway.app)"
+        "+https://legislativo.ecosistematransparencia.com.ar)"
     ),
     "Accept-Language": "es-AR,es;q=0.9",
 }

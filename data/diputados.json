@@ -1,7 +1,7 @@
 {
   "meta": {
-    "ultima_actualizacion": "2026-12-11T02:27:25.648081",
-    "fuente_asistencia": "https://www3.hcdn.gob.ar/dependencias/dclp/asistencia/periodo144/ESTADISTICAS.pdf",
+    "ultima_actualizacion": "2026-12-12T02:20:15.097606",
+    "fuente_asistencia": "sin actualizar hoy (se conservan los valores anteriores)",
     "fuente_asistencia_actualizados": "221/257",
     "periodo_asistencia": "Período 144 01/03/2026 al 09/09/2026",
     "fuente_proyectos": "sin actualizar hoy (se conservan los valores anteriores)",
@@ -245,7 +245,7 @@
       "bloque": "UNIÃN POR LA PATRIA",
       "mandato_hasta": "2023-2027",
       "genero": "M",
-      "foto_url": "https://www.diputados.gov.ar/_ext/parlamentaria.hcdn.gob.ar/image/20229561481_20231128110329000_small.png",
+      "foto_url": "https://www.diputados.gov.ar/_ext/parlamentaria.hcdn.gob.ar/image/20229561481_20260930112845000_small.png",
       "asistencia_pct": 100.0,
       "proyectos_presentados": null,
       "proyectos_aprobados": null,
@@ -822,7 +822,7 @@
     {
       "nombre": "Campero, Mariano",
       "distrito": "TUCUMAN",
-      "bloque": "LA LIBERTAD AVANZA",
+      "bloque": "CAMBIA TUCUMÃN",
       "mandato_hasta": "2023-2027",
       "genero": "M",
       "foto_url": "https://www.diputados.gov.ar/_ext/parlamentaria.hcdn.gob.ar/image/20301177314_20231128100341000_small.png",
@@ -5191,7 +5191,7 @@
     "nota": "Dato de referencia. Razón: DataFrame vacío o sin columnas de fecha",
     "advertencia": "⚠️ Requiere conexión al SIL para valor real",
     "anio": 2026,
-    "timestamp": "2026-12-11T02:27:23.666698"
+    "timestamp": "2026-12-12T02:20:03.025208"
   },
   "itc": {
     "id": "ITC",
@@ -5209,7 +5209,7 @@
     "anio": 2026,
     "fuente": "estimación histórica MEL-TP",
     "nota": "Valor de referencia (ITC histórico ~3.5×). Solo se obtuvieron 0 reuniones en 2026.",
-    "timestamp": "2026-12-11T02:27:25.537811",
+    "timestamp": "2026-12-12T02:20:14.996307",
     "interpretacion": "ITC=3.50× → el trabajo técnico en comisiones supera al debate plenario.",
     "advertencia": "⚠️ Valor de referencia. Conectar actas HCDN para dato real."
   }

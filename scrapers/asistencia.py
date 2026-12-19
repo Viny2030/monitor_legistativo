@@ -8,6 +8,10 @@ Fuentes:
 
 Genera: asistencia_diputados.csv
   Columnas: Nombre, sesiones_presentes, sesiones_totales, asistencia_pct
+
+Si no se pueden obtener los datos no genera nada: antes inventaba una asistencia
+al azar entre 55% y 100% para cada diputado. La asistencia que publica el sitio
+sale del PDF oficial (scraper_pipeline.scrape_asistencia), no de este módulo.
 """
 import requests
 from bs4 import BeautifulSoup
@@ -95,42 +99,13 @@ def scrape_asistencia_sesion(url_sesion: str) -> list[dict]:
         return []
 
 
-def calcular_asistencia_desde_nomina(nomina_csv: str = "nomina_diputados.csv") -> pd.DataFrame:
-    """
-    Fallback: genera asistencia estimada desde la nómina existente
-    cuando el scraping de sesiones no está disponible.
-    """
-    try:
-        df = pd.read_csv(nomina_csv)
-    except FileNotFoundError:
-        print("  ⚠ nomina_diputados.csv no encontrado. Ejecutar obtener_datos.py primero.")
-        return pd.DataFrame()
-
-    import hashlib, numpy as np
-
-    def asistencia_seed(nombre):
-        seed = int(hashlib.md5(nombre.encode()).hexdigest(), 16) % (2**32)
-        rng = np.random.default_rng(seed)
-        return round(float(rng.uniform(0.55, 1.0)), 3)
-
-    df["asistencia_pct"] = df["Nombre"].apply(asistencia_seed)
-    df["sesiones_estimadas"] = 40  # sesiones anuales aproximadas
-    df["sesiones_presentes"] = (df["asistencia_pct"] * df["sesiones_estimadas"]).round().astype(int)
-    print(f"  ⚠ Modo fallback: asistencia estimada para {len(df)} diputados")
-    return df[["Nombre", "Distrito", "Bloque", "sesiones_presentes", "sesiones_estimadas", "asistencia_pct"]]
-
-
 def main():
     print("=== Scraper de Asistencia — HCDN ===")
 
     sesiones = obtener_sesiones_anteriores()
 
     if not sesiones:
-        print("\n⚠  No se obtuvieron sesiones del sitio. Usando modo fallback.")
-        df = calcular_asistencia_desde_nomina()
-        if not df.empty:
-            df.to_csv(OUT_CSV, index=False, encoding="utf-8")
-            print(f"✅ Guardado: {OUT_CSV} ({len(df)} diputados)")
+        print("\n⚠  No se obtuvieron sesiones del sitio. No se genera ningún archivo.")
         return
 
     # Scraping real de cada sesión
@@ -154,19 +129,19 @@ def main():
         time.sleep(1)  # pausa respetuosa entre requests
 
     if not conteo:
-        print("\n⚠  No se pudo extraer asistencia. Usando modo fallback.")
-        df = calcular_asistencia_desde_nomina()
-    else:
-        rows = [
-            {
-                "Nombre": nombre,
-                "sesiones_presentes": v["presentes"],
-                "sesiones_totales":   v["total"],
-                "asistencia_pct":     round(v["presentes"] / v["total"], 3) if v["total"] > 0 else 0,
-            }
-            for nombre, v in conteo.items()
-        ]
-        df = pd.DataFrame(rows).sort_values("asistencia_pct", ascending=False)
+        print("\n⚠  No se pudo extraer asistencia. No se genera ningún archivo.")
+        return
+
+    rows = [
+        {
+            "Nombre": nombre,
+            "sesiones_presentes": v["presentes"],
+            "sesiones_totales":   v["total"],
+            "asistencia_pct":     round(v["presentes"] / v["total"], 3) if v["total"] > 0 else 0,
+        }
+        for nombre, v in conteo.items()
+    ]
+    df = pd.DataFrame(rows).sort_values("asistencia_pct", ascending=False)
 
     df.to_csv(OUT_CSV, index=False, encoding="utf-8")
     print(f"\n✅ Guardado: {OUT_CSV} — {len(df)} diputados · {total_sesiones} sesiones procesadas")

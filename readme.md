@@ -182,7 +182,7 @@ Esta herramienta es de carácter experimental y académico. Los datos provienen 
 
 **Ph.D. Vicente Humberto Monteverde**
 Doctor en Ciencias Económicas · Investigador en economía política y fenómenos de corrupción.
-Autor de la teoría de Transferencia Regresiva de Ingresos y desarrollador del algoritmo XAI aplicado al análisis de contrataciones públicas.
+Autor de la teoría de Transferencia Regresiva de Ingresos y desarrollador del algoritmo aplicado al análisis de contrataciones públicas.
 Publicaciones en *Journal of Financial Crime* (Emerald Publishing).
 
 ✉️ vhmonte@retina.ar · viny01958@gmail.com

@@ -189,7 +189,7 @@ def scrape_nomina():
     try:
         res = requests.get(url, headers=HEADERS, timeout=TIMEOUT, verify=False)
         res.raise_for_status()
-        soup = BeautifulSoup(res.text, "html.parser")
+        soup = BeautifulSoup(res.content, "html.parser")  # bytes: la cabecera declara mal la codificación
         tabla = soup.find("table")
         if not tabla:
             print("[WARN] No se encontro tabla en diputados.gov.ar")

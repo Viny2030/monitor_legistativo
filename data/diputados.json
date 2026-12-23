@@ -1,6 +1,6 @@
 {
   "meta": {
-    "ultima_actualizacion": "2026-12-22T16:34:28.973501",
+    "ultima_actualizacion": "2026-12-23T16:26:59.318723",
     "fuente_asistencia": "sin actualizar hoy (se conservan los valores anteriores)",
     "fuente_asistencia_actualizados": "221/257",
     "periodo_asistencia": "Período 144 01/03/2026 al 09/09/2026",
@@ -338,7 +338,7 @@
       "distrito": "CORDOBA",
       "bloque": "LA LIBERTAD AVANZA",
       "mandato_hasta": "2023-2027",
-      "genero": "M",
+      "genero": "F",
       "foto_url": "https://www.diputados.gov.ar/_ext/parlamentaria.hcdn.gob.ar/image/27275988877_20260915151232000_small.png",
       "asistencia_pct": 100.0,
       "proyectos_presentados": null,
@@ -618,7 +618,7 @@
       "distrito": "SANTA FE",
       "bloque": "LA LIBERTAD AVANZA",
       "mandato_hasta": "2023-2027",
-      "genero": "M",
+      "genero": "F",
       "foto_url": "https://www.diputados.gov.ar/_ext/parlamentaria.hcdn.gob.ar/image/27396592881_20231128103306000_small.png",
       "asistencia_pct": 42.9,
       "proyectos_presentados": null,
@@ -890,7 +890,7 @@
       "distrito": "CIUDAD DE BUENOS AIRES",
       "bloque": "UNIÓN POR LA PATRIA",
       "mandato_hasta": "2025-2029",
-      "genero": "M",
+      "genero": "F",
       "foto_url": "https://www.diputados.gov.ar/_ext/parlamentaria.hcdn.gob.ar/image/27357276328_20251127112232000_small.png",
       "asistencia_pct": 85.7,
       "proyectos_presentados": null,
@@ -5171,9 +5171,9 @@
     "fuente": "Presupuesto Abierto — credito-anual (SAF 313, HCDN)",
     "credito_presupuestado_m": 219790.6,
     "credito_vigente_m": 297871.5,
-    "devengado_m": 255978.8,
-    "ejecucion_al_corte": 0.8594,
-    "corte": "20 Diciembre 2026",
+    "devengado_m": 282372.3,
+    "ejecucion_al_corte": 0.948,
+    "corte": "21 Diciembre 2026",
     "iap": 0.9972,
     "iap_ejercicio": 2025,
     "iap_credito_vigente_m": 217102.4,
@@ -5191,7 +5191,7 @@
     "nota": "Dato de referencia. Razón: DataFrame vacío o sin columnas de fecha",
     "advertencia": "⚠️ Requiere conexión al SIL para valor real",
     "anio": 2026,
-    "timestamp": "2026-12-22T16:34:26.201181"
+    "timestamp": "2026-12-23T16:26:48.149634"
   },
   "itc": {
     "id": "ITC",
@@ -5209,7 +5209,7 @@
     "anio": 2026,
     "fuente": "estimación histórica MEL-TP",
     "nota": "Valor de referencia (ITC histórico ~3.5×). Solo se obtuvieron 0 reuniones en 2026.",
-    "timestamp": "2026-12-22T16:34:28.853585",
+    "timestamp": "2026-12-23T16:26:59.211413",
     "interpretacion": "ITC=3.50× → el trabajo técnico en comisiones supera al debate plenario.",
     "advertencia": "⚠️ Valor de referencia. Conectar actas HCDN para dato real."
   }

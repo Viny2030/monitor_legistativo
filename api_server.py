@@ -176,7 +176,7 @@ def get_frescura():
          "periodo": "composición vigente", "periodo_fin": carga, "ultima_carga": carga,
          "frecuencia": "diaria", "max_dias_carga": 3, "max_dias_periodo": 3},
         {"id": "asistencia", "dato": "Asistencia por diputado (NAPE)", "fuente": "HCDN — estadísticas de asistencia (PDF)",
-         "fuente_url": meta.get("fuente_asistencia"), "periodo": meta.get("periodo_asistencia"),
+         "fuente_url": (meta.get("fuente_asistencia") if str(meta.get("fuente_asistencia") or "").startswith("http") else None), "periodo": meta.get("periodo_asistencia"),
          "periodo_fin": fecha_es((meta.get("periodo_asistencia") or "").split(" al ")[-1]) if meta.get("periodo_asistencia") else None,
          "ultima_carga": carga, "frecuencia": "diaria (la HCDN publica por período)",
          "max_dias_carga": 3, "max_dias_periodo": 120},

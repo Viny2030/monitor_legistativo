@@ -344,6 +344,11 @@ async function explicarConIA(tipo, boxId, btnId) {
 function normalizar(s) {
   return (s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]/g, '');
 }
+// El servidor devuelve un valor de referencia cuando no tiene el dato real:
+// lo avisa en `advertencia` o en `fuente`. Eso no es un dato activo.
+function esEstimacion(live) {
+  return !!(live && (live.advertencia || /estimaci/i.test(live.fuente || '')));
+}
 function renderCard(id, live) {
   const ref = REF[id] || {};
   const tieneLive = !!(live && live.valor !== undefined && live.valor !== null);
@@ -357,7 +362,9 @@ function renderCard(id, live) {
   // NO la fórmula/interpretación de referencia (describirían otro indicador).
   const coincide = !tieneLive || !live.nombre || normalizar(live.nombre) === normalizar(ref.nombre || '');
   const nombre = tieneLive ? (live.nombre || ref.nombre || id) : (ref.nombre || id);
-  const estadoKey = tieneLive ? 'activo' : (ref.estado_ref || 'estimacion');
+  const estadoKey = tieneLive
+    ? (esEstimacion(live) ? 'estimacion' : 'activo')
+    : (ref.estado_ref || 'estimacion');
   const info = ESTADO_INFO[estadoKey] || ESTADO_INFO.estimacion;
   const iaBoxId = `ia-box-${id}`;
   const iaBtnId = `ia-btn-${id}`;
@@ -416,7 +423,7 @@ async function recargarDatos() {
     // no el total crudo que devuelve el servidor: si mañana el backend suma
     // un indicador con un id nuevo (como pasó con "PDA"), no se muestra en
     // esta grilla de 12 y no debe inflar el contador de "en vivo".
-    const enVivo = (data.indicadores || []).filter(i => REF[i.id]).length;
+    const enVivo = (data.indicadores || []).filter(i => REF[i.id] && !esEstimacion(i)).length;
     dot.className = 'status-dot online';
     statusEl.textContent = `✅ Servidor conectado · ${enVivo}/${totalDef} indicadores en vivo · ${new Date().toLocaleTimeString('es-AR')}`;
     document.getElementById('header-subtitulo').textContent =

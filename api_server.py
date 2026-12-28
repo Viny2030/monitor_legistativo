@@ -30,7 +30,7 @@ import subprocess
 import sys
 from collections import defaultdict
 from datetime import datetime
-from fastapi import FastAPI, HTTPException, Header
+from fastapi import FastAPI, HTTPException, Header, Request
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 from fastapi.responses import RedirectResponse
@@ -154,8 +154,9 @@ def _bloque_stats(diputados):
 # Endpoints
 # ---------------------------------------------------------------------------
 @app.get("/")
-def root():
-    return RedirectResponse(url="/dashboard/")
+def root(request: Request):
+    q = request.url.query
+    return RedirectResponse(url="/dashboard/" + (f"?{q}" if q else ""))
 
 
 @app.get("/api/frescura")

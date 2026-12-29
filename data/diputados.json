@@ -1,6 +1,6 @@
 {
   "meta": {
-    "ultima_actualizacion": "2026-12-28T19:56:04.210722",
+    "ultima_actualizacion": "2026-12-29T17:03:11.271674",
     "fuente_asistencia": "sin actualizar hoy (se conservan los valores anteriores)",
     "fuente_asistencia_actualizados": "221/257",
     "periodo_asistencia": "Período 144 01/03/2026 al 09/09/2026",
@@ -1593,7 +1593,7 @@
       "bloque": "LA LIBERTAD AVANZA",
       "mandato_hasta": "2025-2029",
       "genero": "M",
-      "foto_url": "https://www.diputados.gov.ar/_ext/parlamentaria.hcdn.gob.ar/image/20253596814_20251204141955000_small.png",
+      "foto_url": "https://www.diputados.gov.ar/_ext/parlamentaria.hcdn.gob.ar/image/20253596814_20261125130852000_small.png",
       "asistencia_pct": 100.0,
       "proyectos_presentados": 2,
       "proyectos_aprobados": 0,
@@ -5173,7 +5173,7 @@
     "credito_vigente_m": 297871.5,
     "devengado_m": 282372.3,
     "ejecucion_al_corte": 0.948,
-    "corte": "22 Diciembre 2026",
+    "corte": "27 Diciembre 2026",
     "iap": 0.9972,
     "iap_ejercicio": 2025,
     "iap_credito_vigente_m": 217102.4,
@@ -5191,7 +5191,7 @@
     "nota": "Dato de referencia. Razón: DataFrame vacío o sin columnas de fecha",
     "advertencia": "⚠️ Requiere conexión al SIL para valor real",
     "anio": 2026,
-    "timestamp": "2026-12-28T19:55:43.205781"
+    "timestamp": "2026-12-29T17:02:52.408149"
   },
   "itc": {
     "id": "ITC",
@@ -5209,7 +5209,7 @@
     "anio": 2026,
     "fuente": "estimación histórica MEL-TP",
     "nota": "Valor de referencia (ITC histórico ~3.5×). Solo se obtuvieron 0 reuniones en 2026.",
-    "timestamp": "2026-12-28T19:56:04.103007",
+    "timestamp": "2026-12-29T17:03:11.165804",
     "interpretacion": "ITC=3.50× → el trabajo técnico en comisiones supera al debate plenario.",
     "advertencia": "⚠️ Valor de referencia. Conectar actas HCDN para dato real."
   }

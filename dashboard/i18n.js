@@ -5,6 +5,13 @@
 (() => {
   const CFG = {"excluir": "#manual-es,#manual-en,#page-manual", "donde": "header nav", "enlaces": []};
   const T = {
+  "Comparativa — Monitor Legislativo Diputados Argentina": "Comparison — Legislative Monitor, Argentine Chamber of Deputies",
+  "Indicadores & Bibliografía – Monitor Legislativo": "Indicators & bibliography – Legislative Monitor",
+  "Indicadores por Bloque – Monitor Legislativo Diputados Argentina": "Indicators by caucus – Legislative Monitor, Argentine Chamber of Deputies",
+  "Indicadores – Monitor Legislativo Diputados Argentina": "Indicators – Legislative Monitor, Argentine Chamber of Deputies",
+  "Metodología – Monitor Legislativo Diputados Argentina": "Methodology – Legislative Monitor, Argentine Chamber of Deputies",
+  "Monitor de Eficiencia Legislativa – Argentina": "Legislative Efficiency Monitor – Argentina",
+  "Nómina Detallada – Monitor Legislativo Diputados Argentina": "Detailed roster – Legislative Monitor, Argentine Chamber of Deputies",
    "Monitor Legislativo · Indicadores por Bloque": "Legislative Monitor · Indicators by caucus",
    "🔬 Por Bloque": "🔬 By caucus",
    "🏛️ Indicadores Cámara": "🏛️ Chamber indicators",

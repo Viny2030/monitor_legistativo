@@ -1,6 +1,6 @@
 {
   "meta": {
-    "ultima_actualizacion": "2026-12-31T17:04:49.699100",
+    "ultima_actualizacion": "2027-01-01T17:15:10.992199",
     "fuente_asistencia": "sin actualizar hoy (se conservan los valores anteriores)",
     "fuente_asistencia_actualizados": "221/257",
     "periodo_asistencia": "Período 144 01/03/2026 al 09/09/2026",
@@ -5167,17 +5167,12 @@
     }
   ],
   "presupuesto": {
-    "ejercicio": 2026,
+    "ejercicio": 2027,
     "fuente": "Presupuesto Abierto — credito-anual (SAF 313, HCDN)",
-    "credito_presupuestado_m": 219790.6,
-    "credito_vigente_m": 297871.5,
-    "devengado_m": 297040.5,
-    "ejecucion_al_corte": 0.9972,
-    "corte": "29 Diciembre 2026",
     "iap": 0.9972,
-    "iap_ejercicio": 2025,
-    "iap_credito_vigente_m": 217102.4,
-    "iap_devengado_m": 216494.7
+    "iap_ejercicio": 2026,
+    "iap_credito_vigente_m": 297871.5,
+    "iap_devengado_m": 297040.5
   },
   "votaciones": {},
   "tpmp": {
@@ -5190,8 +5185,8 @@
     "fuente": "estimación (rango histórico 30-180 días)",
     "nota": "Dato de referencia. Razón: DataFrame vacío o sin columnas de fecha",
     "advertencia": "⚠️ Requiere conexión al SIL para valor real",
-    "anio": 2026,
-    "timestamp": "2026-12-31T17:04:37.803339"
+    "anio": 2027,
+    "timestamp": "2027-01-01T17:14:50.364214"
   },
   "itc": {
     "id": "ITC",
@@ -5206,10 +5201,10 @@
     "comisiones_con_datos": 0,
     "duracion_promedio_reunion_hs": 2.5,
     "duracion_promedio_sesion_hs": 4.0,
-    "anio": 2026,
+    "anio": 2027,
     "fuente": "estimación histórica MEL-TP",
-    "nota": "Valor de referencia (ITC histórico ~3.5×). Solo se obtuvieron 0 reuniones en 2026.",
-    "timestamp": "2026-12-31T17:04:49.603394",
+    "nota": "Valor de referencia (ITC histórico ~3.5×). Solo se obtuvieron 0 reuniones en 2027.",
+    "timestamp": "2027-01-01T17:15:10.876171",
     "interpretacion": "ITC=3.50× → el trabajo técnico en comisiones supera al debate plenario.",
     "advertencia": "⚠️ Valor de referencia. Conectar actas HCDN para dato real."
   }
